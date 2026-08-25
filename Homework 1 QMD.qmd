@@ -1,0 +1,42 @@
+---
+title: "Intro to Data Science - Homework 1"
+author: "Carlos Petzold"
+format: html
+---
+
+# Section 1
+
+**Question 1: What do you think being a data scientist is about?**
+
+- I think being a Data Scientist is about being able to use several tools, including softwares, programming languages, statistical methodologies along with many other things, to extract meaningful insights from data/information and present the information in an informative way. I think it differs from a traditional statistican in the same sense that an engineer might differ from a physicist; an engineer/data scientist may be considered more "applied" as they traditionally may encounter problems that are more applicable to business/market contexts, while a physicist/statistician could certainly also handle business/market challenges, they may not necessarily have as broad of a tool kit to face these challenges or may not necessarily have to communicate their results/work to the same level as their counterpart. I personally am a Statistician at a research organization, and a lot of my work involves using R and SAS for survey sampling, data processing and cleaning, and imputation. I personally do not have to communicate my work/results to external stakeholders, and the people that do are typically a mix of senior statisticans, project managers, or directors. The data scientists that I have worked with on the other hand seem to have a wider breadth of knowledge at the expense of maybe not having a super in-depth knowledge of all the techniques a statistician may use (not a generalization, just something I have noticed in my limited experience). To conclude, being a data scientist is being able to run through the data lifecycle of collection, processing, analyzing, and communicating data to identify problems and provide solutions using a large tool kit. Kind of like a jack-of-all-data-trades.
+
+**Question 2: What differences/similarities do you see between data scientists and statisticians?**
+
+- As I mentioned above, I think Statisicians have a deeper knowledge of statistical techniques like survey sampling, experimental design, imputation, and possibly model building, while data scientists in many cases (at least in my experience) have knowledge of a very wide range of tools that they can use for many purposes (for example, I did not know what Docker is until it was mentioned in one of the week 1 videos, but I'm sure that 99% of data scientists know what that is and have at least some basic ability to use it). The overlap between the 2 disciplines is quite large though, as both typically use some programming and software skills, require at least basic knowledge of statistical theory and techniques, and in many cases will have to explain their methodologies/results to those who are not as familiar with what they are doing. I think a good analogy would be a statistician being a traditionalist and a data scientist being more of a hipster, in that a lot of the things that a data scientist might do do seem pretty cool and new (take it from me as a statistician), considering that data science blends statistics with computer science and machine learning.
+
+
+
+**Question 3: How do you view yourself in relation to these two areas?**
+
+- I work as a statisician so I mainly view myself as one, but I am hoping to improve my data science skills to help me then become a better data professional as I work through this course :).
+
+# Section 2
+
+```{r Chunk 1}
+
+y <- density(iris$Petal.Width)
+
+class(y)
+typeof(y)
+str(y)
+
+```
+
+## In the chunk above, we are defining an object "y" as the density estimates of Petal Width from the iris data set, and inspecting the class, type, and strucutre of y. In the chunk below, we are plotting this density to visually examine the distribution.
+
+```{r Chunk 2, echo = FALSE}
+
+plot(y)
+
+```
+
